@@ -28,7 +28,7 @@ def calculate_portfolio(prices):
 
     for coin, amount in portfolio.items():
         price = prices.get(coin, {}).get("usd", 0)
-        value = price * 
+        value = price * amount
         total += value
 
         print(f"{coin.title():<12} ${value:,.2f}")
