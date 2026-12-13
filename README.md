@@ -5,7 +5,7 @@ API_URL = "https://api.coingecko.com/api/v3/simple/price"
 portfolio = {
     "bitcoin": 0.05,
     "ethereum": 0.8,
-    "solana": 5,
+    "": 5,
 }
 
 def get_prices(coins):
